@@ -1,0 +1,4 @@
+[client]
+# Hide tracebacks from Jordan; errors show a short message only.
+showErrorDetails = false
+toolbarMode = "minimal"

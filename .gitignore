@@ -1,0 +1,10 @@
+.venv/
+__pycache__/
+.pytest_cache/
+brief.pdf
+
+# planning notes, not part of the submission
+SPEC.md
+STEPS.md
+RUBRIC.md
+ARCHITECTURE.md
